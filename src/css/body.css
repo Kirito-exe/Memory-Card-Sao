@@ -1,0 +1,15 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1em;
+}
+.grid img {
+  object-fit: cover;
+  flex: 1;
+}
+.grid .card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 400px;
+}
