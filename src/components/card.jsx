@@ -1,6 +1,6 @@
 import { useState } from "react"
 
-export default function Card({link,name,parentKey,setParentKey}){
+export default function Card({link,name,setParentKey}){
     const [clickStatus,setClickStatus] = useState(false)
     function onCardClick(){
         if(clickStatus===false){
