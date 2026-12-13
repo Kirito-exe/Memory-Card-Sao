@@ -1,6 +1,6 @@
 import { useState } from "react"
 
-export default function Card({link,name}){
+export default function Card({link,name,parentKey,setParentKey}){
     const [clickStatus,setClickStatus] = useState(false)
     function onCardClick(){
         if(clickStatus===false){
@@ -8,6 +8,7 @@ export default function Card({link,name}){
             console.log("clicked only once rn")
         } else{
             console.log("damn clicked twice")
+            setParentKey(crypto.randomUUID());
         }
     }
     return(
