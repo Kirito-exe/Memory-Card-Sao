@@ -18,8 +18,7 @@ function App() {
           chars[i]["link"] = values[++count];
         }
       })
-      .catch((reject) => {
-        console.log(reject);
+      .catch(() => {
         setIsError(true);
       });
   }, [chars]);
@@ -30,12 +29,15 @@ function App() {
         <h1>
           <img src={saoLogo} alt="sword art online logo" />
         </h1>
-        <h2>Memory Game</h2>
+        <div>
+          <h2>Memory Game</h2>
+          <h3>Pick one and try to not pick it again</h3>
+        </div>
       </header>
       <Body isLoading={isLoading} chars={chars} isError={isError} />
       <footer>
         <small>
-          Made by Kirito(github:{" "}
+          © Sword Art Online | Unofficial Fan Project | Made by Kirito(github:{" "}
           <a href="https://github.com/Kirito-exe">Kirito-exe</a>)
         </small>
       </footer>

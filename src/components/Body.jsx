@@ -5,9 +5,6 @@ import Grid from "./Grid.jsx";
 export default function Body({ isLoading, chars, isError }) {
   const [current, setCurrent] = useState(0);
   const [highest, setHighest] = useState(0);
-  // if(current>highest){
-  //   setHighest(current)
-  // }
   const [key, setKey] = useState(crypto.randomUUID());
   if (isLoading && !isError) {
     return (

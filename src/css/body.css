@@ -9,6 +9,7 @@
   border-bottom: 1px solid rgba(222, 220, 220, 0.295);
   box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.289);
   margin-bottom: 2em;
+  justify-content: center;
 }
 .grid img {
   object-fit: cover;

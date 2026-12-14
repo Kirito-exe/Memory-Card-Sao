@@ -46,7 +46,6 @@ export default function Grid({
       setHighest(current - 1);
     }
     setCurrent(0);
-    console.log("use effect in grid ran");
   }, [setCurrent, setHighest]);
   useEffect(() => {
     const allCard = document.querySelectorAll(".card");

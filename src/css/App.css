@@ -40,10 +40,16 @@ footer {
   border-bottom: 1px solid rgba(222, 220, 220, 0.295);
   box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.289);
 }
+header div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
 .card > div,
 header h2,
 footer small,
 main .scoreBoard span,
+header h3,
 .error section span {
   will-change: background;
   background: linear-gradient(180deg, #fbfeff, #59c3e2);
