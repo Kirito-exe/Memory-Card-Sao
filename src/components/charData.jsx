@@ -7,6 +7,6 @@ export const characters = {
   Eugeo: { id: "3403899783693049", link: null },
   Alice: { id: "6034287195505258", link: null },
   Klein: { id: "3874214725414549", link: null },
-  Quinella: { id: "7550856063877675", link: null },
+  Quinella: { id: "5031103529549680", link: null },
   Suguha: { id: "2323007774412567", link: null },
 };
