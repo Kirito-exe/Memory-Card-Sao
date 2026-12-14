@@ -1,4 +1,5 @@
 import "./css/App.css";
+import saoLogo from "./assests/sao-logo.svg";
 import Body from "./components/Body";
 import { useEffect, useState } from "react";
 import { characters } from "./components/charData";
@@ -21,7 +22,18 @@ function App() {
 
   return (
     <>
+      <header>
+        <h1>
+          <img src={saoLogo} alt="sword art online logo" />
+        </h1>
+        <h2>Memory Game</h2>
+      </header>
       <Body isLoading={isLoading} chars={chars} />
+      <footer>
+        <small>
+          Made by Kirito(github: <a>Kirito-exe</a>)
+        </small>
+      </footer>
     </>
   );
 }

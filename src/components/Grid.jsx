@@ -66,17 +66,4 @@ export default function Grid({
   }, [renderArr]);
 
   return <section className="grid">{renderArr}</section>;
-  /*
-    <section className="grid" key={key}>
-        {
-          (function(){
-            const arr=[];
-            for(const [key,value] of Object.entries(chars)){
-              arr.push(<Card link={value.link} name={key} key={value.id} parentKey={key} setParentKey={(value)=>{setKey(value)}} />)
-            }
-            return arr;
-          }())
-        }
-      </section>
-      */
 }

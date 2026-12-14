@@ -14,9 +14,9 @@ export default function Body({ isLoading, chars }) {
   }
   if (!isLoading) {
     return (
-      <>
-        <section>
-          highest:{highest} current:{current}
+      <main>
+        <section className="scoreBoard">
+          Highest:{highest} Current:{current}
         </section>
         <Grid
           chars={chars}
@@ -27,7 +27,7 @@ export default function Body({ isLoading, chars }) {
           highest={highest}
           setHighest={setHighest}
         />
-      </>
+      </main>
     );
   }
 }

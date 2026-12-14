@@ -1,0 +1,39 @@
+body {
+  background-image: url(../assests/aincrad@3x.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  backdrop-filter: brightness(90%);
+}
+#root {
+  display: grid;
+  grid-template-rows: min-content 1fr min-content;
+  align-items: center;
+  min-height: 100vh;
+}
+header {
+  display: flex;
+  gap: 5em;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5em 5em;
+  background: #203f6e5f;
+  backdrop-filter: blur(5px);
+  border-bottom: 1px solid rgba(222, 220, 220, 0.295);
+  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.289);
+}
+header img {
+  max-width: 40vh;
+}
+header h2 {
+  font-size: 3rem;
+}
+footer {
+  display: grid;
+  place-content: center;
+  background: #203f6e5f;
+  padding: 0.5em;
+  backdrop-filter: blur(5px);
+  border-bottom: 1px solid rgba(222, 220, 220, 0.295);
+  box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.289);
+}
