@@ -39,6 +39,7 @@ footer {
   backdrop-filter: blur(5px);
   border-bottom: 1px solid rgba(222, 220, 220, 0.295);
   box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.289);
+  text-align: center;
 }
 header div {
   display: flex;
