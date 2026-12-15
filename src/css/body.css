@@ -9,7 +9,6 @@
   border-bottom: 1px solid rgba(222, 220, 220, 0.295);
   box-shadow: 3px 3px 3px rgba(0, 0, 0, 0.289);
   margin-bottom: 2em;
-  justify-content: center;
 }
 .grid img {
   object-fit: cover;
@@ -60,4 +59,30 @@ main .scoreBoard {
 }
 .grid .card:hover {
   cursor: pointer;
+}
+
+/* animation */
+.card-container {
+  perspective: 1000px; /* Creates the 3D depth. A higher number results in a shallower effect */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* The card styling: size, background, shadow, and 3D transformation */
+.card {
+  position: relative;
+  max-width: 300px;
+  height: 400px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden; /* Ensures the content stays inside the card */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1); /* Soft shadow around the card */
+  transition:
+    transform 0.2s ease-in-out,
+    box-shadow 0.2s ease-in-out; /* Smooth transition for transformations */
+  transform-style: preserve-3d; /* Ensures that child elements (image, text) are also part of the 3D effect */
+}
+.card:hover {
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.2); /* Increases the shadow to make the card feel more elevated */
 }

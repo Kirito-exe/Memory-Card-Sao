@@ -6,7 +6,7 @@
 :root {
   --background-blur-color: rgba(51, 51, 70, 0.51);
   font-family: "Sao-ui", Arial, Helvetica, sans-serif;
-  letter-spacing: 2px;
+  letter-spacing: 2.5px;
 }
 body {
   background-image: url(../assests/aincrad@3x.webp);

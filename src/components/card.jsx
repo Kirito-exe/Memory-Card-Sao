@@ -10,10 +10,12 @@ export default function Card({ link, name, setParentKey }) {
     }
   }
   return (
-    <div className="card" onClick={onCardClick}>
-      <img src={link} alt={name} />
-      <div>
-        <h2>{name}</h2>
+    <div className="card-container">
+      <div className="card" onClick={onCardClick}>
+        <img src={link} alt={name} />
+        <div>
+          <h2>{name}</h2>
+        </div>
       </div>
     </div>
   );
