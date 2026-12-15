@@ -17,7 +17,7 @@ export default function Body({ isLoading, chars, isError }) {
     return (
       <main className="error">
         <section>
-          <span>An Error occured. Consider reloading the page</span>
+          <span>An Error occured. Consider coming back later.</span>
         </section>
       </main>
     );
