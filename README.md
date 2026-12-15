@@ -23,4 +23,6 @@ This website is created purely out of appreciation for the series. It is not aff
 
 All copyrighted materials remain the property of their respective owners. Credits are provided in recognition of their original creators and rights holders.
 
+Credits to this article on [Medium](https://medium.com/@francesco-saviano/how-to-create-a-3d-tilt-effect-on-a-card-with-html-css-and-javascript-1d0b0ab5a9d7) for teaching me abt 3D tilts( I just copied ngl).
+
 Credits to **DarkBlackSwords** on [fontmeme](https://fontmeme.com/fonts/sao-ui-font/) for the sao-ui font.

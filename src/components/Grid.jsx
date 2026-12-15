@@ -64,8 +64,8 @@ export default function Grid({
 
         // Calculate the rotation angles based on mouse position
         // Multiply by 15 for a stronger tilt effect
-        const rotateX = ((y - centerY) / centerY) * 10; // Tilt on the X-axis (up and down)
-        const rotateY = ((centerX - x) / centerX) * 10; // Tilt on the Y-axis (left and right)
+        const rotateX = ((y - centerY) / centerY) * 15; // Tilt on the X-axis (up and down)
+        const rotateY = ((centerX - x) / centerX) * 15; // Tilt on the Y-axis (left and right)
 
         // Apply the calculated rotation to the card
         card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
