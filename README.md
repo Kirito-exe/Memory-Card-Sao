@@ -5,6 +5,7 @@
 A memory card game based on sao characters where u don't click the same character twice
 
 It uses the test api from [Klipy](https://klipy.com/gifs) so it has a 100 gifs/hr limit. Which implies it can only handle 10 instances in an hour.
+To make it a lil better, I have implemented localStorage so if the user reloads the page or revisits it, the data persists, hence reducing the no of calls.
 
 ## Copyright and Credits:
 

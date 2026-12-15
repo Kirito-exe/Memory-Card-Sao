@@ -1,4 +1,5 @@
-export const characters = {
+import { storageAvailable } from "./localStorage";
+const defaultCharacters = {
   Kirito: { id: "3308287186740211", link: null },
   Asuna: { id: "7289925832954985", link: null },
   Sinon: { id: "3462578705178107", link: null },
@@ -10,3 +11,16 @@ export const characters = {
   Quinella: { id: "5031103529549680", link: null },
   Suguha: { id: "2323007774412567", link: null },
 };
+
+export const characters = (function () {
+  if (storageAvailable("localStorage")) {
+    if (localStorage.getItem("characters") !== null) {
+      const chars = JSON.parse(localStorage.getItem("characters"));
+      return { ...chars };
+    } else {
+      return { ...defaultCharacters };
+    }
+  } else {
+    return { ...defaultCharacters };
+  }
+})();

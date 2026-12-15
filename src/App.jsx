@@ -1,3 +1,9 @@
+/* eslint-disable react-hooks/set-state-in-effect*/
+/* 
+I have to do this as my usestate depends on what value it fetches from characters
+and the useeffect decides if the application is still loading or not
+*/
+
 import "./css/App.css";
 import saoLogo from "./assests/sao-logo.svg";
 import Body from "./components/Body";
@@ -9,18 +15,25 @@ function App() {
   const [isLoading, setIsLoading] = useState(true);
   const [chars] = useState({ ...characters });
   const [isError, setIsError] = useState(false);
+
   useEffect(() => {
-    Promise.all(Object.values(chars).map((child) => fetchGif(child.id)))
-      .then((values) => {
-        setIsLoading(false);
-        let count = -1;
-        for (let i of Object.keys(chars)) {
-          chars[i]["link"] = values[++count];
-        }
-      })
-      .catch(() => {
-        setIsError(true);
-      });
+    if (chars.Kirito.link === null) {
+      Promise.all(Object.values(chars).map((child) => fetchGif(child.id)))
+        .then((values) => {
+          setIsLoading(false);
+          let count = -1;
+          for (let i of Object.keys(chars)) {
+            chars[i]["link"] = values[++count];
+          }
+          const charstring = JSON.stringify(chars);
+          localStorage.setItem("characters", charstring);
+        })
+        .catch(() => {
+          setIsError(true);
+        });
+    } else {
+      setIsLoading(false);
+    }
   }, [chars]);
 
   return (
